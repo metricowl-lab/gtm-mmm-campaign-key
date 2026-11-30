@@ -1,0 +1,6 @@
+homepage: "https://www.metricowl.co.uk"
+documentation: "https://www.metricowl.co.uk/gtm-templates#mmm-campaign-key"
+versions:
+  # Latest version
+  - sha: 90b24cdc044e05e7d5b8f2ff69cf2d155c28ae3a
+    changeNotes: Initial release.
